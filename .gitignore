@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+inspection_report.csv
+repair_worklist.csv

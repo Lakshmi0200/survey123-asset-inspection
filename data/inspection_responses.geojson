@@ -1,0 +1,645 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.68471,
+     35.74347
+    ]
+   },
+   "properties": {
+    "objectid": 1000,
+    "asset_id": "RAL-SGN-828",
+    "asset_type": "sign",
+    "condition": "fair",
+    "priority": 2,
+    "defect": "Bent post",
+    "inspector": "J. Alvarez",
+    "date": "2026-06-05"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.67361,
+     35.78221
+    ]
+   },
+   "properties": {
+    "objectid": 1001,
+    "asset_id": "RAL-SGN-195",
+    "asset_type": "sign",
+    "condition": "fair",
+    "priority": 2,
+    "defect": "Rust / corrosion",
+    "inspector": "J. Alvarez",
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.66861,
+     35.78929
+    ]
+   },
+   "properties": {
+    "objectid": 1002,
+    "asset_id": "RAL-MRK-841",
+    "asset_type": "marker",
+    "condition": "good",
+    "priority": 1,
+    "defect": "",
+    "inspector": "J. Alvarez",
+    "date": "2026-06-14"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.68048,
+     35.74307
+    ]
+   },
+   "properties": {
+    "objectid": 1003,
+    "asset_id": "RAL-CLV-485",
+    "asset_type": "culvert",
+    "condition": "fair",
+    "priority": 2,
+    "defect": "Missing bolts",
+    "inspector": "J. Alvarez",
+    "date": "2026-06-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.62129,
+     35.74898
+    ]
+   },
+   "properties": {
+    "objectid": 1004,
+    "asset_id": "RAL-CLV-593",
+    "asset_type": "culvert",
+    "condition": "poor",
+    "priority": 4,
+    "defect": "Bent post",
+    "inspector": "J. Alvarez",
+    "date": "2026-06-09"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.58103,
+     35.82573
+    ]
+   },
+   "properties": {
+    "objectid": 1005,
+    "asset_id": "RAL-GDR-197",
+    "asset_type": "guardrail",
+    "condition": "good",
+    "priority": 2,
+    "defect": "",
+    "inspector": "M. Chen",
+    "date": "2026-06-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.60293,
+     35.73248
+    ]
+   },
+   "properties": {
+    "objectid": 1006,
+    "asset_id": "RAL-CLV-812",
+    "asset_type": "culvert",
+    "condition": "fair",
+    "priority": 2,
+    "defect": "Vegetation obstruction",
+    "inspector": "J. Alvarez",
+    "date": "2026-06-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.65813,
+     35.74986
+    ]
+   },
+   "properties": {
+    "objectid": 1007,
+    "asset_id": "RAL-MRK-512",
+    "asset_type": "marker",
+    "condition": "good",
+    "priority": 2,
+    "defect": "",
+    "inspector": "J. Alvarez",
+    "date": "2026-06-18"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.57938,
+     35.74583
+    ]
+   },
+   "properties": {
+    "objectid": 1008,
+    "asset_id": "RAL-SGN-255",
+    "asset_type": "sign",
+    "condition": "good",
+    "priority": 1,
+    "defect": "",
+    "inspector": "M. Chen",
+    "date": "2026-06-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.69363,
+     35.79322
+    ]
+   },
+   "properties": {
+    "objectid": 1009,
+    "asset_id": "RAL-MRK-597",
+    "asset_type": "marker",
+    "condition": "fair",
+    "priority": 3,
+    "defect": "Faded / low reflectivity",
+    "inspector": "J. Alvarez",
+    "date": "2026-06-26"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.69686,
+     35.76447
+    ]
+   },
+   "properties": {
+    "objectid": 1010,
+    "asset_id": "RAL-CLV-696",
+    "asset_type": "culvert",
+    "condition": "fair",
+    "priority": 3,
+    "defect": "Cracked",
+    "inspector": "M. Chen",
+    "date": "2026-06-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.59178,
+     35.82194
+    ]
+   },
+   "properties": {
+    "objectid": 1011,
+    "asset_id": "RAL-SIG-297",
+    "asset_type": "signal",
+    "condition": "failed",
+    "priority": 4,
+    "defect": "Missing bolts",
+    "inspector": "M. Chen",
+    "date": "2026-06-23"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.64282,
+     35.80131
+    ]
+   },
+   "properties": {
+    "objectid": 1012,
+    "asset_id": "RAL-SIG-938",
+    "asset_type": "signal",
+    "condition": "fair",
+    "priority": 2,
+    "defect": "Partially collapsed",
+    "inspector": "M. Chen",
+    "date": "2026-06-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.67826,
+     35.78757
+    ]
+   },
+   "properties": {
+    "objectid": 1013,
+    "asset_id": "RAL-SIG-973",
+    "asset_type": "signal",
+    "condition": "good",
+    "priority": 2,
+    "defect": "",
+    "inspector": "T. Boone",
+    "date": "2026-06-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.61287,
+     35.77215
+    ]
+   },
+   "properties": {
+    "objectid": 1014,
+    "asset_id": "RAL-MRK-654",
+    "asset_type": "marker",
+    "condition": "good",
+    "priority": 1,
+    "defect": "",
+    "inspector": "T. Boone",
+    "date": "2026-06-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.67394,
+     35.75548
+    ]
+   },
+   "properties": {
+    "objectid": 1015,
+    "asset_id": "RAL-GDR-818",
+    "asset_type": "guardrail",
+    "condition": "fair",
+    "priority": 2,
+    "defect": "Missing bolts",
+    "inspector": "M. Chen",
+    "date": "2026-06-07"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.65956,
+     35.7536
+    ]
+   },
+   "properties": {
+    "objectid": 1016,
+    "asset_id": "RAL-MRK-404",
+    "asset_type": "marker",
+    "condition": "good",
+    "priority": 2,
+    "defect": "",
+    "inspector": "T. Boone",
+    "date": "2026-06-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.64397,
+     35.81842
+    ]
+   },
+   "properties": {
+    "objectid": 1017,
+    "asset_id": "RAL-SGN-384",
+    "asset_type": "sign",
+    "condition": "poor",
+    "priority": 5,
+    "defect": "Partially collapsed",
+    "inspector": "T. Boone",
+    "date": "2026-06-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.58045,
+     35.81279
+    ]
+   },
+   "properties": {
+    "objectid": 1018,
+    "asset_id": "RAL-MRK-383",
+    "asset_type": "marker",
+    "condition": "good",
+    "priority": 2,
+    "defect": "",
+    "inspector": "M. Chen",
+    "date": "2026-06-09"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.68111,
+     35.7535
+    ]
+   },
+   "properties": {
+    "objectid": 1019,
+    "asset_id": "RAL-GDR-747",
+    "asset_type": "guardrail",
+    "condition": "good",
+    "priority": 1,
+    "defect": "",
+    "inspector": "T. Boone",
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.6174,
+     35.82371
+    ]
+   },
+   "properties": {
+    "objectid": 1020,
+    "asset_id": "RAL-GDR-978",
+    "asset_type": "guardrail",
+    "condition": "poor",
+    "priority": 4,
+    "defect": "Rust / corrosion",
+    "inspector": "M. Chen",
+    "date": "2026-06-10"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.66912,
+     35.81195
+    ]
+   },
+   "properties": {
+    "objectid": 1021,
+    "asset_id": "RAL-MRK-822",
+    "asset_type": "marker",
+    "condition": "good",
+    "priority": 1,
+    "defect": "",
+    "inspector": "J. Alvarez",
+    "date": "2026-06-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.61067,
+     35.76238
+    ]
+   },
+   "properties": {
+    "objectid": 1022,
+    "asset_id": "RAL-MRK-537",
+    "asset_type": "marker",
+    "condition": "fair",
+    "priority": 3,
+    "defect": "Missing bolts",
+    "inspector": "J. Alvarez",
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.689,
+     35.7842
+    ]
+   },
+   "properties": {
+    "objectid": 1023,
+    "asset_id": "RAL-SGN-605",
+    "asset_type": "sign",
+    "condition": "good",
+    "priority": 1,
+    "defect": "",
+    "inspector": "M. Chen",
+    "date": "2026-06-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.57903,
+     35.75311
+    ]
+   },
+   "properties": {
+    "objectid": 1024,
+    "asset_id": "RAL-GDR-979",
+    "asset_type": "guardrail",
+    "condition": "fair",
+    "priority": 2,
+    "defect": "Cracked",
+    "inspector": "M. Chen",
+    "date": "2026-06-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.69124,
+     35.7515
+    ]
+   },
+   "properties": {
+    "objectid": 1025,
+    "asset_id": "RAL-CLV-990",
+    "asset_type": "culvert",
+    "condition": "good",
+    "priority": 2,
+    "defect": "",
+    "inspector": "M. Chen",
+    "date": "2026-06-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.63147,
+     35.77241
+    ]
+   },
+   "properties": {
+    "objectid": 1026,
+    "asset_id": "RAL-MRK-193",
+    "asset_type": "marker",
+    "condition": "fair",
+    "priority": 2,
+    "defect": "Missing bolts",
+    "inspector": "M. Chen",
+    "date": "2026-06-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.66521,
+     35.77643
+    ]
+   },
+   "properties": {
+    "objectid": 1027,
+    "asset_id": "RAL-SIG-531",
+    "asset_type": "signal",
+    "condition": "poor",
+    "priority": 3,
+    "defect": "Vegetation obstruction",
+    "inspector": "M. Chen",
+    "date": "2026-06-27"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.59057,
+     35.79475
+    ]
+   },
+   "properties": {
+    "objectid": 1028,
+    "asset_id": "RAL-GDR-273",
+    "asset_type": "guardrail",
+    "condition": "fair",
+    "priority": 3,
+    "defect": "Missing bolts",
+    "inspector": "J. Alvarez",
+    "date": "2026-06-25"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.68881,
+     35.77281
+    ]
+   },
+   "properties": {
+    "objectid": 1029,
+    "asset_id": "RAL-SGN-441",
+    "asset_type": "sign",
+    "condition": "fair",
+    "priority": 3,
+    "defect": "Faded / low reflectivity",
+    "inspector": "T. Boone",
+    "date": "2026-06-28"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.62608,
+     35.7358
+    ]
+   },
+   "properties": {
+    "objectid": 1030,
+    "asset_id": "RAL-MRK-972",
+    "asset_type": "marker",
+    "condition": "fair",
+    "priority": 3,
+    "defect": "Vegetation obstruction",
+    "inspector": "M. Chen",
+    "date": "2026-06-18"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.63281,
+     35.75598
+    ]
+   },
+   "properties": {
+    "objectid": 1031,
+    "asset_id": "RAL-SGN-498",
+    "asset_type": "sign",
+    "condition": "poor",
+    "priority": 5,
+    "defect": "Missing bolts",
+    "inspector": "T. Boone",
+    "date": "2026-06-15"
+   }
+  }
+ ]
+}
